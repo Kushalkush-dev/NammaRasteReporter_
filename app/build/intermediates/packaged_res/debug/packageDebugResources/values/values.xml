@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAFA</color>
+    <color name="error">#B00020</color>
+    <color name="on_background">#000000</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_surface">#000000</color>
+    <color name="primary">#FF6D00</color>
+    <color name="primary_variant">#E65100</color>
+    <color name="secondary">#1565C0</color>
+    <color name="secondary_variant">#0D47A1</color>
+    <color name="status_in_progress">#2196F3</color>
+    <color name="status_pending">#FFC107</color>
+    <color name="status_resolved">#4CAF50</color>
+    <color name="surface">#FFFFFF</color>
+    <string name="app_name">Namma-Raste</string>
+    <string name="broken_light">Broken Streetlight</string>
+    <string name="camera_permission_required">Camera permission is required to capture photos</string>
+    <string name="capture_photo">Capture Photo</string>
+    <string name="continue_button">Continue</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="location_permission_required">Location permission is required to capture GPS coordinates</string>
+    <string name="login_subtitle">Enter your name to continue</string>
+    <string name="login_title">Welcome to Namma-Raste</string>
+    <string name="logout">Logout</string>
+    <string name="my_reports_tab">My Reports</string>
+    <string name="no_reports">No reports yet</string>
+    <string name="pothole">Pothole</string>
+    <string name="profile_tab">Profile</string>
+    <string name="report_submitted">Report Submitted!</string>
+    <string name="report_tab">Report</string>
+    <string name="search_hint">Enter Ticket ID</string>
+    <string name="select_type">Select Issue Type</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_resolved">Resolved</string>
+    <string name="status_submitted">Submitted</string>
+    <string name="ticket_id">Ticket ID</string>
+    <string name="track_status">Track Status</string>
+    <string name="username_hint">Your Name</string>
+    <style name="Theme.NammaRasteReporter" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+    </style>
+</resources>

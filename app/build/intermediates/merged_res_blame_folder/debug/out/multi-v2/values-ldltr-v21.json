@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.nammaraste.reporter.app-mergeDebugResources-71:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Kushal J\\.gradle\\caches\\9.0.0\\transforms\\d29348c26d04f6085facfdd4cfd28b98\\transformed\\appcompat-1.6.1\\res\\values-ldltr-v21\\values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}

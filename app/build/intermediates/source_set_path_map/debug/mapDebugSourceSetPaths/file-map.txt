@@ -1,0 +1,75 @@
+com.nammaraste.reporter.app-camera-video-1.3.0-0 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\0b461245d839f00fa14adbd1e7ce3f4f\transformed\camera-video-1.3.0\res
+com.nammaraste.reporter.app-ui-tooling-preview-release-1 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\0f5507e4de232c65b0444a04175e1afb\transformed\ui-tooling-preview-release\res
+com.nammaraste.reporter.app-camera-core-1.3.0-2 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\1442e5a32ebe233bda68bc64b099885e\transformed\camera-core-1.3.0\res
+com.nammaraste.reporter.app-emoji2-1.4.0-3 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\16ddaf3b663b02934b60984234085d92\transformed\emoji2-1.4.0\res
+com.nammaraste.reporter.app-runtime-release-4 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\196feb2865568396f8156931963e1206\transformed\runtime-release\res
+com.nammaraste.reporter.app-sqlite-2.4.0-5 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\1dd97be58d885d9ae1764600aff72c27\transformed\sqlite-2.4.0\res
+com.nammaraste.reporter.app-annotation-experimental-1.3.1-6 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\1f11d3799c66455fb63b7786279a9f01\transformed\annotation-experimental-1.3.1\res
+com.nammaraste.reporter.app-savedstate-1.2.1-7 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\20844e4ed275f28470c09b0f68d912bb\transformed\savedstate-1.2.1\res
+com.nammaraste.reporter.app-fragment-1.5.1-8 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\21aeb06454f07b3d18663ea30351f441\transformed\fragment-1.5.1\res
+com.nammaraste.reporter.app-navigation-runtime-2.7.5-9 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\259e331c9c839d660a0e40b76f61531d\transformed\navigation-runtime-2.7.5\res
+com.nammaraste.reporter.app-room-ktx-2.6.0-10 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\2748f44142ae04efeedf6137b4240ddc\transformed\room-ktx-2.6.0\res
+com.nammaraste.reporter.app-foundation-release-11 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\2801d318eb27bbe0af399cc7406b4da4\transformed\foundation-release\res
+com.nammaraste.reporter.app-activity-ktx-1.8.1-12 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\28da9dc9dd2b6adb1950159f7e7baa97\transformed\activity-ktx-1.8.1\res
+com.nammaraste.reporter.app-datastore-preferences-1.0.0-13 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\4220a33842d74f80e1e5b21b9b774b88\transformed\datastore-preferences-1.0.0\res
+com.nammaraste.reporter.app-appcompat-resources-1.6.1-14 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\460dc7c627533805b30bc81fa24580e4\transformed\appcompat-resources-1.6.1\res
+com.nammaraste.reporter.app-play-services-basement-18.1.0-15 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\49c2a2f042a6e980b531f9389903071d\transformed\play-services-basement-18.1.0\res
+com.nammaraste.reporter.app-savedstate-ktx-1.2.1-16 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\4dca4802f9c991cba12ffdf8b475aac6\transformed\savedstate-ktx-1.2.1\res
+com.nammaraste.reporter.app-lifecycle-runtime-compose-2.6.2-17 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\4f24d43871fa0e4acdacc1edf84f8c8a\transformed\lifecycle-runtime-compose-2.6.2\res
+com.nammaraste.reporter.app-lifecycle-runtime-ktx-2.6.2-18 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\4f876fbe6ef80d2620c6aa3d65cf925e\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.nammaraste.reporter.app-camera-camera2-1.3.0-19 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\50efeaad7d861d3a9eff4a670eb6a633\transformed\camera-camera2-1.3.0\res
+com.nammaraste.reporter.app-customview-poolingcontainer-1.0.0-20 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\524b788d780cb099bba2d991e564d17f\transformed\customview-poolingcontainer-1.0.0\res
+com.nammaraste.reporter.app-material-icons-extended-release-21 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\54262e131897b9ed7d96d5097e0bc1ed\transformed\material-icons-extended-release\res
+com.nammaraste.reporter.app-ui-text-release-22 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\5532b376bf5b2bab9d4d58baecdd7769\transformed\ui-text-release\res
+com.nammaraste.reporter.app-navigation-runtime-ktx-2.7.5-23 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\5c6fe8e807dc690e1a2d0e63c8b7f1cb\transformed\navigation-runtime-ktx-2.7.5\res
+com.nammaraste.reporter.app-core-ktx-1.12.0-24 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\5d5551d2bfea2f8194216fc1e8b39247\transformed\core-ktx-1.12.0\res
+com.nammaraste.reporter.app-lifecycle-runtime-2.6.2-25 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\6453554e5ff6a417647c96b7afb9cc12\transformed\lifecycle-runtime-2.6.2\res
+com.nammaraste.reporter.app-lifecycle-viewmodel-savedstate-2.6.2-26 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\732f04ecfea4712064641135fe4c920a\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.nammaraste.reporter.app-lifecycle-process-2.6.2-27 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\762ebf0fcb92f86c808a098d25d1f41e\transformed\lifecycle-process-2.6.2\res
+com.nammaraste.reporter.app-lifecycle-livedata-core-2.6.2-28 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\776230df39f598a2f10ede4f040e797e\transformed\lifecycle-livedata-core-2.6.2\res
+com.nammaraste.reporter.app-ui-release-29 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\794b46a59c0d819b4d1f4ca95b9eb1ce\transformed\ui-release\res
+com.nammaraste.reporter.app-ui-util-release-30 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\7ab3640065e8616bc0ca406dda1c2b1b\transformed\ui-util-release\res
+com.nammaraste.reporter.app-camera-view-1.3.0-31 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\7aecf8fdc6cc943f17234671eee05f66\transformed\camera-view-1.3.0\res
+com.nammaraste.reporter.app-ui-test-manifest-1.5.4-32 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\7b1b3c0f7bb3f24fcffe1af6a37abd69\transformed\ui-test-manifest-1.5.4\res
+com.nammaraste.reporter.app-lifecycle-livedata-2.6.2-33 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\80b4944ec24499549dda85da23ff575a\transformed\lifecycle-livedata-2.6.2\res
+com.nammaraste.reporter.app-animation-core-release-34 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\81533a7d540e0f91482a26869e28a0d3\transformed\animation-core-release\res
+com.nammaraste.reporter.app-appcompat-1.6.1-35 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\8650db5b3abc1ac5359d0669c176016a\transformed\appcompat-1.6.1\res
+com.nammaraste.reporter.app-profileinstaller-1.3.1-36 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\8a9c9129965ad605785e44ceec812531\transformed\profileinstaller-1.3.1\res
+com.nammaraste.reporter.app-lifecycle-viewmodel-2.6.2-37 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\8bf622f4b81a7838c1ce466b32348175\transformed\lifecycle-viewmodel-2.6.2\res
+com.nammaraste.reporter.app-hilt-navigation-1.1.0-38 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\8f582f9e8cee6ad246fc32286aab4d1d\transformed\hilt-navigation-1.1.0\res
+com.nammaraste.reporter.app-ui-tooling-release-39 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\8f61c802ad8fd202316d0ab49b478ff0\transformed\ui-tooling-release\res
+com.nammaraste.reporter.app-activity-1.8.1-40 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\96fbbe88940653f51c3b8f9ad8469b14\transformed\activity-1.8.1\res
+com.nammaraste.reporter.app-emoji2-views-helper-1.4.0-41 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\9a343d1f1b6b64b2478fbe3de5a6493d\transformed\emoji2-views-helper-1.4.0\res
+com.nammaraste.reporter.app-play-services-base-18.1.0-42 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\9be5a6d75f113cde5d7ebfaf8b0bc868\transformed\play-services-base-18.1.0\res
+com.nammaraste.reporter.app-material-ripple-release-43 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\a3664599ac558a748c9d1d476a1154ed\transformed\material-ripple-release\res
+com.nammaraste.reporter.app-ui-graphics-release-44 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\a47468be5c2b90414c6b8bc9d92834e1\transformed\ui-graphics-release\res
+com.nammaraste.reporter.app-activity-compose-1.8.1-45 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\ab85782ad0a65992fb44f64fdc763e73\transformed\activity-compose-1.8.1\res
+com.nammaraste.reporter.app-navigation-common-ktx-2.7.5-46 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\abcdd730c136b9af7d63e9ed3b32e7a0\transformed\navigation-common-ktx-2.7.5\res
+com.nammaraste.reporter.app-camera-lifecycle-1.3.0-47 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\ac55d5f4cc4f6dfb3cfde96979e8aa93\transformed\camera-lifecycle-1.3.0\res
+com.nammaraste.reporter.app-datastore-1.0.0-48 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\ae458f9fc1f5c2664c7d830195ccc6e2\transformed\datastore-1.0.0\res
+com.nammaraste.reporter.app-lifecycle-viewmodel-compose-2.6.2-49 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\b4104da3782121c651eab1ff94ae2a88\transformed\lifecycle-viewmodel-compose-2.6.2\res
+com.nammaraste.reporter.app-lifecycle-viewmodel-ktx-2.6.2-50 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\b595a5f26425f82ce362035ca8dd39d4\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.nammaraste.reporter.app-material-release-51 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\b5bb9fd4d4790a5a749c42b0dbbceff1\transformed\material-release\res
+com.nammaraste.reporter.app-hilt-navigation-compose-1.1.0-52 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\b689f1109206b84975c6608237d38605\transformed\hilt-navigation-compose-1.1.0\res
+com.nammaraste.reporter.app-core-1.12.0-53 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\b71d4fc06fd487f4583d5e7246bca3f6\transformed\core-1.12.0\res
+com.nammaraste.reporter.app-core-runtime-2.2.0-54 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\b7539e54ffef2a13ff505e5e7c78b259\transformed\core-runtime-2.2.0\res
+com.nammaraste.reporter.app-navigation-compose-2.7.5-55 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\be7154b2cccbb1a5db371fda5e8fda44\transformed\navigation-compose-2.7.5\res
+com.nammaraste.reporter.app-ui-geometry-release-56 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\beac484e5bef7b5e8739cc7997cb020a\transformed\ui-geometry-release\res
+com.nammaraste.reporter.app-sqlite-framework-2.4.0-57 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\c69cf656c1bee8d1f962a638a6638cae\transformed\sqlite-framework-2.4.0\res
+com.nammaraste.reporter.app-material3-1.1.2-58 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\cb951e9c906c0b9ed7408fc02e1cc4bf\transformed\material3-1.1.2\res
+com.nammaraste.reporter.app-ui-tooling-data-release-59 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\cebdba3f3e46a2094548c81f12fa62e4\transformed\ui-tooling-data-release\res
+com.nammaraste.reporter.app-runtime-saveable-release-60 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\d078a9149949bf1c206baef00cb782a9\transformed\runtime-saveable-release\res
+com.nammaraste.reporter.app-coil-base-2.5.0-61 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\d718cc465eed3c60e241aa8a2ae9e233\transformed\coil-base-2.5.0\res
+com.nammaraste.reporter.app-startup-runtime-1.1.1-62 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\dcbe3817cffc4e082c6085f68663a2e2\transformed\startup-runtime-1.1.1\res
+com.nammaraste.reporter.app-foundation-layout-release-63 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\e3cc286e77c8be2af0b17e1ff39d862f\transformed\foundation-layout-release\res
+com.nammaraste.reporter.app-navigation-common-2.7.5-64 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\ed5c6b169aae7cacd3a0f08c0d3ffece\transformed\navigation-common-2.7.5\res
+com.nammaraste.reporter.app-room-runtime-2.6.0-65 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\ede433c587bd89f0909b274207ddc734\transformed\room-runtime-2.6.0\res
+com.nammaraste.reporter.app-material-icons-core-release-66 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\f345dbba8c0169e21bdd5c4814c8b3cf\transformed\material-icons-core-release\res
+com.nammaraste.reporter.app-animation-release-67 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\f79c892a2a20366b5be465aa60c0c17e\transformed\animation-release\res
+com.nammaraste.reporter.app-ui-unit-release-68 C:\Users\Kushal J\.gradle\caches\9.0.0\transforms\fd89225e49fc506282b3eb3b94cab64a\transformed\ui-unit-release\res
+com.nammaraste.reporter.app-resValues-69 D:\Coding\Internship Project Chandru\app\build\generated\res\resValues\debug
+com.nammaraste.reporter.app-packageDebugResources-70 D:\Coding\Internship Project Chandru\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.nammaraste.reporter.app-packageDebugResources-71 D:\Coding\Internship Project Chandru\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.nammaraste.reporter.app-debug-72 D:\Coding\Internship Project Chandru\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.nammaraste.reporter.app-debug-73 D:\Coding\Internship Project Chandru\app\src\debug\res
+com.nammaraste.reporter.app-main-74 D:\Coding\Internship Project Chandru\app\src\main\res
